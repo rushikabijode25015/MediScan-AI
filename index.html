@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rushika Bijode | AI Engineer & Backend Developer</title>
+    <meta name="description" content="Portfolio of Rushika Bijode - Computer Science Student, AI Engineer & Backend Developer specializing in RAG platforms, FastAPI, PyTorch, and Microservices.">
+    <meta name="keywords" content="Rushika Bijode, AI Engineer, Backend Developer, RAG, FastAPI, Python, Machine Learning, VIT Vellore">
+    <meta name="author" content="Rushika Bijode">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome & DevIcons for SVG/Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Canvas Background Animation -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-text">&lt;Rushika<span class="highlight">/</span>&gt;</span>
+            </a>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> About</a>
+                <a href="#skills" class="nav-link"><i class="fa-solid fa-code"></i> Skills</a>
+                <a href="#experience" class="nav-link"><i class="fa-solid fa-briefcase"></i> Experience</a>
+                <a href="#projects" class="nav-link"><i class="fa-solid fa-layer-group"></i> Projects</a>
+                <a href="#achievements" class="nav-link"><i class="fa-solid fa-trophy"></i> Certifications</a>
+                <a href="#contact" class="nav-link nav-btn"><i class="fa-solid fa-paper-plane"></i> Contact</a>
+            </div>
+
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge-pill">
+                    <span class="status-dot"></span> Open to Full-Time & Internship Opportunities
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Rushika Bijode</span>
+                </h1>
+                <h2 class="hero-subtitle">
+                    I am a <span class="typing-text" id="typing"></span><span class="cursor">&nbsp;</span>
+                </h2>
+                <p class="hero-description">
+                    Computer Science undergraduate at <strong>VIT Vellore</strong> ('26) specializing in <strong>Backend Microservices</strong>, <strong>RAG & AI Architectures</strong>, and <strong>Distributed Systems</strong>.
+                </p>
+                
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="Rushika_Bijode_Resume.pdf" target="_blank" class="btn btn-outline">
+                        <i class="fa-solid fa-file-arrow-down"></i> <span>Download CV</span>
+                    </a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/rushikabijode25015" target="_blank" class="social-icon" title="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/rushika-bijode-7b527b26b" target="_blank" class="social-icon" title="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:rushika25015@gmail.com" class="social-icon" title="Email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                    <a href="tel:+917972229861" class="social-icon" title="Phone">
+                        <i class="fa-solid fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <div class="image-card-container">
+                    <div class="glow-effect"></div>
+                    <div class="image-frame">
+                        <img src="photo.jpeg" alt="Rushika Bijode Profile Photo" class="profile-img">
+                    </div>
+                    
+                    <!-- Floating Quick Stats Badges -->
+                    <div class="floating-badge badge-1">
+                        <div class="icon-box"><i class="fa-solid fa-brain"></i></div>
+                        <div>
+                            <h4>RAG & AI</h4>
+                            <p>LangChain & FAISS</p>
+                        </div>
+                    </div>
+
+                    <div class="floating-badge badge-2">
+                        <div class="icon-box"><i class="fa-solid fa-server"></i></div>
+                        <div>
+                            <h4>FastAPI & Docker</h4>
+                            <p>Scalable Backends</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Metrics Counter Section -->
+    <section class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-chart-line"></i></div>
+                <div class="stat-number" data-target="94">%</div>
+                <div class="stat-label">Model Accuracy (CNNs)</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-network-wired"></i></div>
+                <div class="stat-number" data-target="100">+</div>
+                <div class="stat-label">Concurrent AI Agents</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-bolt"></i></div>
+                <div class="stat-number" data-target="30">%</div>
+                <div class="stat-label">Latency Reduction</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div class="stat-number">8.0</div>
+                <div class="stat-label">CGPA at VIT Vellore</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">WHO I AM</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card main-about">
+                    <p class="lead-text">
+                        Driven Computer Science student at <strong>Vellore Institute of Technology (VIT)</strong> with a strong technical foundation in backend engineering, database architectures, and artificial intelligence.
+                    </p>
+                    <p class="body-text">
+                        I specialize in architecting high-throughput REST APIs, containerized microservices with Docker, and cutting-edge Retrieval-Augmented Generation (RAG) platforms using LangChain, HuggingFace, and FAISS. Passionate about applying AI/ML model deployment (ResNet-50, BERT transformers) to solve real-world problems.
+                    </p>
+                    
+                    <div class="about-details-grid">
+                        <div class="detail-item">
+                            <span class="detail-label"><i class="fa-solid fa-location-dot"></i> Location:</span>
+                            <span class="detail-value">Amravati, Maharashtra, India</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label"><i class="fa-solid fa-graduation-cap"></i> Degree:</span>
+                            <span class="detail-value">B.Tech in Computer Science</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label"><i class="fa-solid fa-building-columns"></i> University:</span>
+                            <span class="detail-value">VIT Vellore (2022 - 2026)</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label"><i class="fa-solid fa-envelope"></i> Email:</span>
+                            <span class="detail-value"><a href="mailto:rushika25015@gmail.com">rushika25015@gmail.com</a></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-card flex-center edu-card">
+                    <div class="card-icon"><i class="fa-solid fa-building-columns"></i></div>
+                    <h3>Education Highlights</h3>
+                    <h4 class="edu-school">Vellore Institute of Technology</h4>
+                    <p class="edu-degree">B.Tech in Computer Science</p>
+                    <span class="edu-badge">June 2022 – June 2026</span>
+                    <div class="cgpa-pill">CGPA: 8.0 / 10.0</div>
+                    <ul class="edu-highlights">
+                        <li><i class="fa-solid fa-check-circle"></i> Specialization in Systems & AI</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Active Hackathon Contributor</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Vitronix Club Head of Management</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section skills-section" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">MY STACK</span>
+                <h2 class="section-title">Technical Expertise</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="skills-tabs">
+                <button class="tab-btn active" data-category="all">All Skills</button>
+                <button class="tab-btn" data-category="backend">Backend & Microservices</button>
+                <button class="tab-btn" data-category="ai">AI, ML & RAG</button>
+                <button class="tab-btn" data-category="languages">Languages</button>
+                <button class="tab-btn" data-category="databases">Databases & DevOps</button>
+            </div>
+
+            <div class="skills-grid" id="skills-grid">
+                <!-- Skill items generated dynamically or static with attributes -->
+                <div class="skill-card" data-category="backend">
+                    <i class="devicon-fastapi-plain colored"></i>
+                    <span>FastAPI</span>
+                    <div class="skill-level" style="width: 90%;"></div>
+                </div>
+                <div class="skill-card" data-category="backend">
+                    <i class="devicon-flask-original"></i>
+                    <span>Flask</span>
+                    <div class="skill-level" style="width: 85%;"></div>
+                </div>
+                <div class="skill-card" data-category="backend">
+                    <i class="devicon-django-plain colored"></i>
+                    <span>Django</span>
+                    <div class="skill-level" style="width: 80%;"></div>
+                </div>
+                <div class="skill-card" data-category="backend">
+                    <i class="fa-solid fa-gears"></i>
+                    <span>REST APIs & Microservices</span>
+                    <div class="skill-level" style="width: 95%;"></div>
+                </div>
+
+                <div class="skill-card" data-category="ai">
+                    <i class="devicon-python-plain colored"></i>
+                    <span>LangChain & RAG</span>
+                    <div class="skill-level" style="width: 90%;"></div>
+                </div>
+                <div class="skill-card" data-category="ai">
+                    <i class="devicon-pytorch-original colored"></i>
+                    <span>PyTorch</span>
+                    <div class="skill-level" style="width: 85%;"></div>
+                </div>
+                <div class="skill-card" data-category="ai">
+                    <i class="devicon-tensorflow-line colored"></i>
+                    <span>TensorFlow / Keras</span>
+                    <div class="skill-level" style="width: 80%;"></div>
+                </div>
+                <div class="skill-card" data-category="ai">
+                    <i class="fa-solid fa-vector-square"></i>
+                    <span>FAISS & HuggingFace</span>
+                    <div class="skill-level" style="width: 85%;"></div>
+                </div>
+
+                <div class="skill-card" data-category="languages">
+                    <i class="devicon-python-plain colored"></i>
+                    <span>Python</span>
+                    <div class="skill-level" style="width: 95%;"></div>
+                </div>
+                <div class="skill-card" data-category="languages">
+                    <i class="devicon-cplusplus-plain colored"></i>
+                    <span>C++</span>
+                    <div class="skill-level" style="width: 80%;"></div>
+                </div>
+                <div class="skill-card" data-category="languages">
+                    <i class="devicon-java-plain colored"></i>
+                    <span>Java</span>
+                    <div class="skill-level" style="width: 85%;"></div>
+                </div>
+                <div class="skill-card" data-category="languages">
+                    <i class="devicon-javascript-plain colored"></i>
+                    <span>JavaScript</span>
+                    <div class="skill-level" style="width: 85%;"></div>
+                </div>
+                <div class="skill-card" data-category="languages">
+                    <i class="devicon-r-plain colored"></i>
+                    <span>SQL & R</span>
+                    <div class="skill-level" style="width: 85%;"></div>
+                </div>
+
+                <div class="skill-card" data-category="databases">
+                    <i class="devicon-postgresql-plain colored"></i>
+                    <span>PostgreSQL & MySQL</span>
+                    <div class="skill-level" style="width: 90%;"></div>
+                </div>
+                <div class="skill-card" data-category="databases">
+                    <i class="devicon-mongodb-plain colored"></i>
+                    <span>MongoDB (NoSQL)</span>
+                    <div class="skill-level" style="width: 85%;"></div>
+                </div>
+                <div class="skill-card" data-category="databases">
+                    <i class="devicon-docker-plain colored"></i>
+                    <span>Docker</span>
+                    <div class="skill-level" style="width: 85%;"></div>
+                </div>
+                <div class="skill-card" data-category="databases">
+                    <i class="devicon-git-plain colored"></i>
+                    <span>Git & GitHub</span>
+                    <div class="skill-level" style="width: 90%;"></div>
+                </div>
+                <div class="skill-card" data-category="databases">
+                    <i class="devicon-amazonwebservices-plain-wordmark colored"></i>
+                    <span>AWS & GCP</span>
+                    <div class="skill-level" style="width: 75%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section class="section experience-section" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">CAREER PATH</span>
+                <h2 class="section-title">Work Experience</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"><i class="fa-solid fa-briefcase"></i></div>
+                    <div class="timeline-date">Jan 2026 – May 2026</div>
+                    <div class="timeline-content glass-card">
+                        <div class="exp-header">
+                            <div>
+                                <h3 class="exp-title">Software Engineering Intern</h3>
+                                <h4 class="exp-company">Virtual Internship Program | Remote</h4>
+                            </div>
+                            <span class="exp-type-badge">Internship</span>
+                        </div>
+                        <ul class="exp-bullets">
+                            <li><strong>Backend Optimization:</strong> Developed and optimized robust backend REST APIs using Python and FastAPI, reducing response latencies by <strong>30%</strong> through SQL/NoSQL query optimization.</li>
+                            <li><strong>Microservices Deployment:</strong> Built and deployed containerized web services using Docker, Flask, and Django, ensuring consistent development environments and streamlining CI/CD pipelines.</li>
+                            <li><strong>Database Architecture:</strong> Implemented relational (PostgreSQL/MySQL) and non-relational (MongoDB) database integrations, designing schemas to support high-throughput write operations.</li>
+                            <li><strong>RAG Platform Engineering:</strong> Designed and deployed a Retrieval-Augmented Generation (RAG) system utilizing LangChain, HuggingFace models, and FAISS vector indexing, boosting information retrieval accuracy by <strong>40%</strong>.</li>
+                            <li><strong>Agile Collaboration:</strong> Collaborated in an agile workflow using Git for version control, conducting code reviews, writing automated unit tests, and optimizing code execution.</li>
+                        </ul>
+                        <div class="tags-container">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">FastAPI</span>
+                            <span class="tech-tag">LangChain</span>
+                            <span class="tech-tag">FAISS</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">PORTFOLIO WORK</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="projects-grid">
+                
+                <!-- Project 1 -->
+                <div class="project-card glass-card">
+                    <div class="project-banner banner-1">
+                        <div class="project-badge">Distributed AI</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">AgentOrch – Multi-Agent Orchestration Platform</h3>
+                        <p class="project-desc">
+                            Architected a distributed multi-agent orchestration system that dynamically routes tasks and manages states across autonomous AI agents. Engineered real-time WebSockets and asyncio protocols to coordinate 100+ concurrent executions with an interactive React execution graph.
+                        </p>
+                        <div class="project-metrics">
+                            <div class="metric"><i class="fa-solid fa-bolt"></i> 100+ Concurrent Agents</div>
+                            <div class="metric"><i class="fa-solid fa-clock"></i> Real-time WebSockets</div>
+                        </div>
+                        <div class="tags-container">
+                            <span class="tech-tag">FastAPI</span>
+                            <span class="tech-tag">WebSockets</span>
+                            <span class="tech-tag">asyncio</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Python</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/rushikabijode25015/Distributed-AI-Agent-Orchestrator" target="_blank" class="btn btn-sm btn-outline">
+                                <i class="fa-brands fa-github"></i> Code
+                            </a>
+                            <a href="https://agent-orch-iit.loca.lt" target="_blank" class="btn btn-sm btn-primary">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card">
+                    <div class="project-banner banner-2">
+                        <div class="project-badge">Computer Vision & Healthcare</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">MediScan AI – Medical Diagnosis Platform</h3>
+                        <p class="project-desc">
+                            Engineered an AI medical diagnosis platform using ResNet-50 transfer learning to detect anomalies from medical imagery. Trained CNN models on 15,000+ images achieving 94% accuracy, integrated Grad-CAM heatmaps for visual explainability in clinical validation.
+                        </p>
+                        <div class="project-metrics">
+                            <div class="metric"><i class="fa-solid fa-bullseye"></i> 94% Accuracy</div>
+                            <div class="metric"><i class="fa-solid fa-images"></i> 15,000+ Dataset</div>
+                        </div>
+                        <div class="tags-container">
+                            <span class="tech-tag">PyTorch</span>
+                            <span class="tech-tag">ResNet-50</span>
+                            <span class="tech-tag">Grad-CAM</span>
+                            <span class="tech-tag">Flask API</span>
+                            <span class="tech-tag">OpenCV</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/rushikabijode25015" target="_blank" class="btn btn-sm btn-outline">
+                                <i class="fa-brands fa-github"></i> Code Repository
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card">
+                    <div class="project-banner banner-3">
+                        <div class="project-badge">NLP & Streaming</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">SentimentFlow – Real-Time Sentiment Analytics</h3>
+                        <p class="project-desc">
+                            Built a high-performance sentiment and emotion analytics pipeline by fine-tuning BERT transformer models. Scaled streaming architecture using FastAPI and WebSockets to process 500+ events per minute with a 91% F1-score and real-time React dashboard.
+                        </p>
+                        <div class="project-metrics">
+                            <div class="metric"><i class="fa-solid fa-gauge-high"></i> 500+ Events/min</div>
+                            <div class="metric"><i class="fa-solid fa-chart-pie"></i> 91% F1-Score</div>
+                        </div>
+                        <div class="tags-container">
+                            <span class="tech-tag">BERT Transformers</span>
+                            <span class="tech-tag">FastAPI</span>
+                            <span class="tech-tag">WebSockets</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">HuggingFace</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/rushikabijode25015" target="_blank" class="btn btn-sm btn-outline">
+                                <i class="fa-brands fa-github"></i> Code Repository
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Achievements -->
+    <section class="section achievements-section" id="achievements">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">CREDENTIALS & HONORS</span>
+                <h2 class="section-title">Certifications & Achievements</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="achievements-grid">
+                <div class="cert-card glass-card">
+                    <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+                    <h3>IBM Generative AI Professional</h3>
+                    <p>Certified in LLMs, Prompt Engineering, LangChain, RAG Systems, and AI Application Deployment.</p>
+                    <span class="cert-issuer"><i class="fa-solid fa-award"></i> IBM Authorized Certification</span>
+                </div>
+
+                <div class="cert-card glass-card">
+                    <div class="cert-icon"><i class="fa-brands fa-java"></i></div>
+                    <h3>Oracle Certified Professional</h3>
+                    <p>Java SE Developer certification validating deep OOP architecture, data structures, and multi-threading capabilities.</p>
+                    <span class="cert-issuer"><i class="fa-solid fa-award"></i> Oracle Certification</span>
+                </div>
+
+                <div class="cert-card glass-card">
+                    <div class="cert-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Web & AI Specializations</h3>
+                    <p>HTML, CSS, JavaScript Web Development (Coursera) & Deep Learning AI/ML Specialization (Udemy).</p>
+                    <span class="cert-issuer"><i class="fa-solid fa-award"></i> Coursera & Udemy</span>
+                </div>
+
+                <div class="cert-card glass-card">
+                    <div class="cert-icon"><i class="fa-solid fa-medal"></i></div>
+                    <h3>Open-Source & Hackathons</h3>
+                    <p>Deployed 5+ production AI/Full-Stack applications; active open-source contributor and hackathon finalist.</p>
+                    <span class="cert-issuer"><i class="fa-solid fa-star"></i> Hackathon Finalist</span>
+                </div>
+            </div>
+
+            <!-- Leadership Activities -->
+            <div class="leadership-wrapper">
+                <h3 class="subsection-title"><i class="fa-solid fa-users"></i> Leadership & Campus Activities</h3>
+                <div class="leadership-grid">
+                    <div class="activity-card glass-card">
+                        <h4>Vitronix Club</h4>
+                        <span class="activity-role">Head of Event Management Team</span>
+                        <p>Coordinated with stakeholders and managed deliverables for large-scale college technical events under strict deadlines.</p>
+                    </div>
+                    <div class="activity-card glass-card">
+                        <h4>Cyber Warriors Club</h4>
+                        <span class="activity-role">Event Coordinator</span>
+                        <p>Organized cybersecurity workshops, CTF challenges, and technical speaker sessions for 300+ student participants.</p>
+                    </div>
+                    <div class="activity-card glass-card">
+                        <h4>Cultural Clubs</h4>
+                        <span class="activity-role">Marathi & Hindi Cultural Coordinator</span>
+                        <p>Led cultural initiatives, event logistics, and coordinated major annual campus cultural programs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">LET'S CONNECT</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-card glass-card">
+                    <h3>Contact Information</h3>
+                    <p>Feel free to reach out for software engineering roles, AI projects, research collaborations, or technical inquiries.</p>
+                    
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <span>Email</span>
+                                <a href="mailto:rushika25015@gmail.com">rushika25015@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <span>Phone</span>
+                                <a href="tel:+917972229861">+91 7972229861</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <span>Location</span>
+                                <p>Amravati, Maharashtra, India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <a href="https://github.com/rushikabijode25015" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="https://linkedin.com/in/rushika-bijode-7b527b26b" target="_blank"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+                    </div>
+                </div>
+
+                <div class="contact-form-card glass-card">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" required placeholder="Enter your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" required placeholder="name@company.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" required placeholder="Project Inquiry / Job Opportunity">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" required placeholder="Hello Rushika, I would like to discuss..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                            <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        <div id="form-status" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 <strong>Rushika Bijode</strong>. Built with precision and passion.</p>
+            <div class="footer-links">
+                <a href="#hero">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
